@@ -1,0 +1,66 @@
+{
+  "produtos": [
+    {
+      "codigo": 1,
+      "nome": "camiseta",
+      "preco": 50.00,
+      "categoria": "Roupas"
+    },
+    {
+      "codigo": 2,
+      "nome": "Vestido",
+      "preco": 85.00,
+      "categoria": "Roupas"
+    },
+    {
+      "codigo": 3,
+      "nome": "Bandana",
+      "preco": 35.00,
+      "categoria": "Acessorios"
+    },
+    {
+      "codigo": 4,
+      "nome": "Gravata",
+      "preco": 45.00,
+      "categoria": "Acessorios"
+    },
+    {
+      "codigo": 5,
+      "nome": "Casaco",
+      "preco": 85.00,
+      "categoria": "Roupas"
+    },
+    {
+      "codigo": 6,
+      "nome": "Capa de chuva",
+      "preco": 85.00,
+      "categoria": "Acessorios"
+    },
+    {
+      "codigo": 7,
+      "nome": "Roupa pós-cirúrgica",
+      "preco": 85.00,
+      "categoria": "Roupas"
+    }
+  ],
+  "Clientes": [
+    {
+      "codigo": 1,
+      "nome": "",
+      "telefone": "(11) 99999-9999",
+      "idade": ""
+    },
+    {
+      "codigo": 2,
+      "nome": "",
+      "telefone": "(11) 99999-9999",
+      "idade": ""
+    },
+    {
+      "codigo": 3,
+      "nome": "",
+      "telefone": "(11) 99999-9999",
+      "idade": ""
+    }
+  ]
+}
