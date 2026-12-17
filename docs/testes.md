@@ -33,5 +33,15 @@
 | **Causa raiz** | O arquivo `dados.json` estava fora do diretório esperado na execução e/ou continha linhas de texto/comentário com `#`, o que viola a especificação JSON (que não aceita comentários) |
 | **Solução** | Movemos ou referenciamos `dados.json` no diretório correto esperado pelo script, removemos o texto inválido mantendo apenas estrutura JSON válida (objetos/arrays com aspas duplas) e validamos o carregamento em Python via `json.load()` |
 | **Resultado** | `dados.json` passou a ser localizado no diretório correto e carregado em Python sem erros de caminho ou de sintaxe |
-```[cite: 2, 3]
 
+## Registro de Troubleshooting — Delimitadores e Otimização do Catálogo em `dados.json`
+
+| Campo | Descrição |
+| :--- | :--- |
+| **Problema** | Falha de sintaxe no `json.load()` (`JSONDecodeError`) e catálogo desalinhado com os cenários de teste (`CT01` a `CT09`) |
+| **Sintoma** | Execução do `main.py` falhando com `JSONDecodeError: Expecting ',' delimiter` na leitura de `dados.json`, além de itens/preços no catálogo que não cobriam diretamente os casos de teste |
+| **Investigação** | Inspecionamos as linhas apontadas no traceback de `dados.json` e comparamos os itens/preços cadastrados em `produtos` com os cenários obrigatórios `CT01` a `CT09` |
+| **Causa raiz** | Ausência de vírgulas (`,`) separando objetos consecutivos na lista `produtos` do `dados.json` e catálogo inicial com 10 itens sem os valores exatos para validar todos os testes |
+| **Solução** | Adicionamos as vírgulas faltantes entre os objetos em `dados.json` e ajustamos o catálogo para 7 itens (`Camiseta` R$ 50,00; `Vestido` R$ 100,00; `Casaco` R$ 150,00; `Roupa pós-cirúrgica` R$ 200,00; `Bandana` R$ 30,00; `Gravata` R$ 20,00; `Fantasia Stitch` R$ 100,01), mantendo a estrutura de `Clientes` |
+| **Resultado** | `dados.json` passou a carregar sem erros de delimitador e o catálogo ficou alinhado aos cenários `CT01` a `CT09` para nova bateria de testes |
+```[cite: 1, 2, 3, 4]
