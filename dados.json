@@ -48,6 +48,12 @@
       "preco": 30.00,
       "categoria": "Acessorios"
     }
+      {
+      "codigo": 9,
+      "nome": "Guia",
+      "preco": 20.00,
+      "categoria": "Acessorios"
+    }
   ],
   "Clientes": [
     {
