@@ -54,6 +54,12 @@
       "preco": 20.00,
       "categoria": "Acessorios"
     }
+      {
+      "codigo": 10,
+      "nome": "Fantasia Stitch",
+      "preco": 100.01,
+      "categoria": "Acessorios"
+    }
   ],
   "Clientes": [
     {
