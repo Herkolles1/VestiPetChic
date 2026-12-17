@@ -42,6 +42,12 @@
       "preco": 85.00,
       "categoria": "Roupas"
     }
+     {
+      "codigo": 8,
+      "nome": "Oculos",
+      "preco": 30.00,
+      "categoria": "Acessorios"
+    }
   ],
   "Clientes": [
     {
