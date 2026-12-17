@@ -4,7 +4,6 @@
 
 *Projeto:* VestiPetChic  
 *Sistema:* Mini PDV (Ponto de Venda)  
-*Repositório:* https://github.com/Herkolles1/VestiPetChic.git
 
 O VestiPetChic é um sistema simples de ponto de venda desenvolvido em Python para registrar compras, calcular os valores dos produtos, somar os itens, verificar descontos e apresentar o total a pagar. O sistema é executado via terminal, sem interface gráfica.
 
