@@ -1,5 +1,7 @@
 # Resultados dos Testes
 
+## 1ª Execução (Antes dos Ajustes)
+
 | Teste | Resultado esperado | Resultado obtido | Status |
 | :--- | :--- | :--- | :--- |
 | CT01 | R$ 50 | R$ 50 | Aprovado |
@@ -11,6 +13,20 @@
 | CT07 | R$ 50 | R$ 70 | Reprovado |
 | CT08 | Finalizar o registro | Registro Finalizado | Aprovado |
 | CT09 | R$ 90,01 | R$ 100 | Reprovado |
+
+## 2ª Execução (Após os Ajustes)
+
+| Teste | Resultado esperado | Resultado obtido | Status |
+| :--- | :--- | :--- | :--- |
+| CT01 | R$ 50 | R$ 50 | Aprovado |
+| CT02 | R$ 100 | R$ 100 | Aprovado |
+| CT03 | R$ 135 | R$ 135 | Aprovado |
+| CT04 | R$ 180 | R$ 180 | Aprovado |
+| CT05 | R$ 60 | R$ 60 | Aprovado |
+| CT06 | R$ 135 | R$ 135 | Aprovado |
+| CT07 | R$ 50 | R$ 50 | Aprovado |
+| CT08 | Finalizar o registro | Finalizado | Aprovado |
+| CT09 | R$ 90,01 | R$ 90,01 | Aprovado |
 
 ## Registro de Troubleshooting — Falta de Produtos com Valores Esperados (CT05, CT07 e CT09)
 
@@ -43,5 +59,4 @@
 | **Investigação** | Inspecionamos as linhas apontadas no traceback de `dados.json` e comparamos os itens/preços cadastrados em `produtos` com os cenários obrigatórios `CT01` a `CT09` |
 | **Causa raiz** | Ausência de vírgulas (`,`) separando objetos consecutivos na lista `produtos` do `dados.json` e catálogo inicial com 10 itens sem os valores exatos para validar todos os testes |
 | **Solução** | Adicionamos as vírgulas faltantes entre os objetos em `dados.json` e ajustamos o catálogo para 7 itens (`Camiseta` R$ 50,00; `Vestido` R$ 100,00; `Casaco` R$ 150,00; `Roupa pós-cirúrgica` R$ 200,00; `Bandana` R$ 30,00; `Gravata` R$ 20,00; `Fantasia Stitch` R$ 100,01), mantendo a estrutura de `Clientes` |
-| **Resultado** | `dados.json` passou a carregar sem erros de delimitador e o catálogo ficou alinhado aos cenários `CT01` a `CT09` para nova bateria de testes |
-```[cite: 1, 2, 3, 4]
+| **Resultado** | `dados.json` passou a carregar sem erros de delimitador e o catálogo ficou alinhado aos cenários `CT01` a `CT09` para nova bateria de testes[cite: 1, 2, 3, 4]
