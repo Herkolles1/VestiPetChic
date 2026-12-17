@@ -27,8 +27,6 @@
 | CT007 | Produtos de R$ 20,00 e R$ 30,00 | R$ 50,00 | R$ 50,00 | Aprovado |
 | CT008 | Digitar "n" na repetição | Finalizado | Finalizado | Aprovado |
 | CT009 | Compra de R$ 100,01 | R$ 90,01 | R$ 90,01 | Aprovado |
-| CT010 | Compra de R$ 250,00 | R$ 212,50 | R$ 212,50 | Aprovado |
-| CT011 | Compra de R$ 360,00 | R$ 288,00 | R$ 288,00 | Aprovado |
 
 ---
 
