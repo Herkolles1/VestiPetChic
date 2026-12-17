@@ -72,7 +72,7 @@
 ## Prints do Troubleshooting
 
 ### Falta de Produtos com Valores Esperados (CT05, CT07 e CT09)
-![Evidência - Falta de produtos com valores esperados](../assets/troubleshooting-produtos.png)
+![Evidência - Falta de produtos com valores esperados](assets/troubleshooting-valores-produtos)
 
 ### Carregamento e Validação de `dados.json`
 ![Evidência - Erro ao carregar ou validar dados.json](../assets/troubleshooting-json-load.png)
